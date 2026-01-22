@@ -1,2 +1,2 @@
 <?php
-echo "praktik cd/ci"
+echo "praktik ci/cd"
